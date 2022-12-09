@@ -36,7 +36,7 @@ Open Azure portal (portal.azure.com), open the **resource group** where you crea
 
 Select your organization, repository and branch (ex: main).
 
-![Creating swa part 3](https://user-images.githubusercontent.com/2404846/206490599-79b0865f-52f0-4de6-98a0-2b536713f92c.png)
+![Creating swa part 3](https://user-images.githubusercontent.com/2404846/206797962-cb04afc1-5001-42b5-8715-4f03d62e0f7e.png)
 
 Select **Blazor** as your *Build Presets*. The *App location* needs to be the location of the project file; in our case `src/admin`.  The Api is in the `src/api`. The *App artifact location* can be left to wwwroot. 
 
