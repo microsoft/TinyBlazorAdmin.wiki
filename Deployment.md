@@ -40,7 +40,13 @@ Select your organization, repository and branch (ex: main).
 
 Select **Blazor** as your *Build Presets*. The *App location* needs to be the location of the project file; in our case `src/admin`.  The Api is in the `src/api`. The *App artifact location* can be left to wwwroot. 
 
-Once it's all filled, click the Review, and create button. It will takes a few minutes to get deployed. During this time let's create and configure our security components.
+Once it's all filled, click the Review, and create button. 
+
+This will create a continuous integration continuous deployment (CI-CD) on in your GitHub repository. You can see it in the tab **Actions**
+
+![Github Action](https://user-images.githubusercontent.com/2404846/206798379-dc50c7e1-cf1b-43cd-8f99-bbd7696c2cdb.png)
+
+It will take a few minutes to get deployed. When finished successfully, you will see a little green circle with a check mark in it.
 
 ## Create Invite to add users to the Admin role
 
