@@ -63,6 +63,7 @@ The TinyBlazorAdmin doesn't need to have a custom domain name. It's just a websi
 
 ![add customDomain application setting](https://user-images.githubusercontent.com/2404846/206491320-36ad0789-999e-421f-a51c-f902ae4d5d6d.png)
 
+⚠️ Don't forget to save by clicking the **Save** button, at the top of the page.
 
 ## Create Invite to add users to the Admin role
 
