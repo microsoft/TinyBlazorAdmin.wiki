@@ -48,16 +48,6 @@ This will create a continuous integration continuous deployment (CI-CD) on in yo
 
 It will take a few minutes to get deployed. When finished successfully, you will see a little green circle with a check mark in it.
 
-## Create Invite to add users to the Admin role
-
-Users need to be part of the of the role **admin** (all lowercase). To add them you need to use the *Role management* interface from in the Azure portal.
-
-From the [portal](https://portal.azure.com/), open your static web app and select the *Role management* from the left options list. From there click the Invite button make sure you type **admin** all lowercase without extra spaces in the Role field.
-
-![Create invite](https://user-images.githubusercontent.com/2404846/206490753-2299d7e9-b828-465c-9a30-9a0d6870c7e3.png)
-
-This will create an invite that you can share with the recipient. Once the invite is accepted, the name should be visible in the list.
-
 ## Configuration 
 
 Let's add the connection to the Azure Storage table. In your AzUrlShortener resource group us look for the Azure storage starting by "urldata" and grab the connectionstring.
@@ -72,6 +62,18 @@ Now that we have the connectionstring, add it the application setting of the Azu
 The TinyBlazorAdmin doesn't need to have a custom domain name. It's just a website that will be used internally. So, we can use the default URL provided by Azure Static Web App. However, to let it know what is the domain add another application setting named `customDomain`. This will be used in the copy button to quickly copy the short URL to the clipboard.
 
 ![add customDomain application setting](https://user-images.githubusercontent.com/2404846/206491320-36ad0789-999e-421f-a51c-f902ae4d5d6d.png)
+
+
+## Create Invite to add users to the Admin role
+
+Users need to be part of the of the role **admin** (all lowercase). To add them you need to use the *Role management* interface from in the Azure portal.
+
+From the [portal](https://portal.azure.com/), open your static web app and select the *Role management* from the left options list. From there click the Invite button make sure you type **admin** all lowercase without extra spaces in the Role field.
+
+![Create invite](https://user-images.githubusercontent.com/2404846/206490753-2299d7e9-b828-465c-9a30-9a0d6870c7e3.png)
+
+This will create an invite that you can share with the recipient. Once the invite is accepted, the name should be visible in the list.
+
 
 ## Try it!
 
