@@ -19,7 +19,7 @@ After a few seconds, you should now be in your version of the TinyBlazorAdmin pr
 
 ## Deploy AzUrlShortener (the Backend)
 
-This project is a frontend for [Azure Url Shortener](https://github.com/FBoucher/AzUrlShortener). If it's not already done you will need to deploy this project in your Azure subscription. 
+This project is a frontend for [Azure Url Shortener](https://github.com/microsoft/AzUrlShortener). If it's not already done you will need to deploy this project in your Azure subscription. 
 
 ## Deploy TinyBlazorAdmin
 
