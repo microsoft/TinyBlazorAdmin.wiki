@@ -1,5 +1,4 @@
-Welcome to the Tiny Blazor Admin wiki!
+# Depricated
+This repo has been deprecated, its content was combined into [AzUrlShortener](https://github.com/microsoft/AzUrlShortener). All further updates will be done to the code base in that repository.
 
-This project is Admin tools for Azure Url Shortener using Blazor Single Page Application (webassembly). 
-
-You can find the [deployment steps here](https://github.com/microsoft/TinyBlazorAdmin/wiki/Deployment).
+Read the previous documentation via the menu on the right.
